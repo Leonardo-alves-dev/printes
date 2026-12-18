@@ -4,7 +4,8 @@ Site institucional desenvolvido para a **Printes**, empresa especializada em sol
 
 ## 🌐 Demonstração
 
-[Acessar o site](https://printes.netlify.app/)
+[Acessar o site](https://printes.com.br/)
+<img width="1905" height="906" alt="image" src="https://github.com/user-attachments/assets/dcf2c361-c230-4871-b582-114413a8c299" />
 
 ## 📌 Sobre o projeto
 
